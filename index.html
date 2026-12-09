@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2b"><title>The Pattinson Family | Personality Match</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Serif+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar"><a class="brand" href="#top"><span class="crest">✦</span><span>THE PATTINSON FAMILY<small>RAVENCLAW · PERSONALITY MATCH</small></span></a><span class="top-note">A STUDY IN COMPATIBILITY</span></header>
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-copy"><div class="eyebrow"><i></i> AN INVITATION TO DISCOVER <i></i></div><p class="overline">FIVE PERSONALITIES · ONE CONNECTION</p>
+  <h1 id="siteHeading">Which Pattinson<br><em>Are You Meant For?</em></h1>
+  <p class="hero-thai">คุณเหมาะกับใครในตระกูลแพททินสัน</p>
+  <p class="intro" id="introCopy">บางความสัมพันธ์ไม่ได้เกิดจากการเหมือนกัน<br>แต่อาจเกิดจากการเข้าใจกันในแบบที่ไม่มีใครคาดคิด</p>
+  <button class="primary-btn" id="startBtn">เริ่มค้นหาความเข้ากันได้ <span>↗</span></button>
+  <p class="micro">10 QUESTIONS &nbsp;·&nbsp; 5 POSSIBLE CONNECTIONS</p></div>
+  <div class="hero-art" id="heroArt" role="img" aria-label="ภาพปกตระกูลแพททินสัน"></div>
+</section>
+<section class="quiz-section hidden" id="quizSection">
+  <div class="section-heading"><p class="overline">THE COMPATIBILITY EXAMINATION</p><h2>ทำความรู้จักตัวเองให้มากขึ้น</h2><p>เลือกคำตอบที่ใกล้เคียงกับตัวคุณที่สุด ไม่ต้องคิดว่าคำตอบไหนจะทำให้ได้ใคร</p></div>
+  <div class="quiz-shell"><div class="progress-meta"><span id="questionCount">QUESTION 01 / 10</span><span id="progressPercent">10%</span></div><div class="progress-track"><div id="progressBar"></div></div>
+    <div class="question-card"><div class="question-number" id="questionNumber">01</div><h3 id="questionText"></h3><p class="choose-note">เลือกเพียงหนึ่งคำตอบ</p><div class="options" id="options"></div>
+    <div class="quiz-nav"><button class="text-btn" id="backBtn" disabled>← ย้อนกลับ</button><button class="primary-btn" id="nextBtn" disabled>คำถามถัดไป <span>→</span></button></div></div>
+  </div>
+</section>
+<section class="result-section hidden" id="resultSection">
+  <div class="section-heading"><p class="overline">YOUR CONNECTION HAS BEEN REVEALED</p><h2>ผลการวิเคราะห์ของคุณ</h2><p>นี่คือบุคคลที่มีแนวโน้มเข้ากับคุณได้ดีที่สุด จากคำตอบทั้ง 10 ข้อ</p></div>
+  <div id="resultContent"></div>
+  <div class="result-actions"><button class="primary-btn" id="retryBtn">ทำแบบทดสอบอีกครั้ง ↗</button><button class="text-btn" id="homeBtn">กลับสู่หน้าแรก</button></div>
+</section>
+<section class="family-strip" id="familyStrip"><div class="section-heading"><p class="overline">FIVE DISTINCT PERSONALITIES</p><h2>The Pattinsons</h2><p>สมาชิกทั้งห้าแห่งบ้านเรเวนคลอ</p></div><div class="family-grid" id="familyGrid"></div></section>
+</main>
+<footer><span>THE PATTINSON FAMILY</span><span>✦ &nbsp; RAVENCLAW &nbsp; ✦</span><span>AN UNOFFICIAL PERSONALITY EXPERIENCE</span></footer>
+<script src="app.js"></script>
+</body></html>
